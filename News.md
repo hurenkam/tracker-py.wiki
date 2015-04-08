@@ -1,3 +1,9 @@
+## April 8th 2015
+
+### Switch to GitHub
+
+Since google seems to be closing it's hosting service, I thought it wise to move this code to github, where it now resides. I do still need to manually move some content & screenshots, which will happen in the course of the following months. At least the trunk code is now available, as well as the old wiki content (albeit not in a presentable format just yet)
+
 ## July 13th 2010:
 
 ### Short update
